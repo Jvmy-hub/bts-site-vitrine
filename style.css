@@ -1,0 +1,24 @@
+.choix {
+margin-left: 716px;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+}
+.titre {
+margin-left: 653px;
+color: rgba(0, 0, 0, 0.73);
+}
+body {
+background-image:  url(restobg2.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+margin-bottom: 500px;
+}
+.intro {
+display: flex;
+width: 250px;
+border: 4px solid rgba(171, 27, 27, 0.474);
+   padding: 100px;
+ }
+
